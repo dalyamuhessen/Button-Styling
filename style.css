@@ -1,0 +1,63 @@
+.button-container button{
+    display: block;
+    text-align: center;
+    font-size: 16px;
+    padding: 10px;
+    margin-left:100px;
+}
+.button-container button:hover{
+    background-color: #28a397;
+    color: rgb(0, 0, 0);
+}
+.search-button{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border:rgb(10, 186, 181) solid 2px;
+    border-radius:20px;
+    font-weight: bold;
+    color:rgb(10, 186, 181) ;
+    background-color:rgb(244, 241, 219);
+    width:50vw;               
+    height:5vw;            
+    min-width:70px;    
+    min-height:40px;
+    max-width:200px; 
+    max-height:40px;
+    margin-top: 100px;
+}
+.plus-button{
+    display: flex;
+    justify-content: center;
+    /* border:rgb(10, 186, 181) solid 2px; */
+    border:none;
+    color:white;
+    border-radius:50%;
+    background-color:rgb(35, 229, 181);
+    /* width:10%;
+    height: 15%; */
+    width:4vw;               
+    height:4vw;            
+    min-width:60px;    
+    min-height:60px;
+    max-width:100px; 
+    max-height:100px;
+    margin-top: 20px;
+}
+.create-account-button{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color:white;
+    border:rgb(10, 186, 181) solid 2px;
+    box-shadow: 4px 4px black; 
+    border:black solid 3px;
+    background-color:rgb(6, 122, 239);
+    width:50vw;               
+    height:5vw;            
+    min-width:70px;    
+    min-height:40px;
+    max-width:200px; 
+    max-height:40px;
+    margin-top: 20px;
+}
